@@ -1,0 +1,11 @@
+# Project exclude paths
+/target/
+
+# Gizli bilgiler - ASLA commit edilmemeli (sifreler, API anahtarlari, token'lar)
+config.properties
+
+# IDE
+/.idea/
+
+# Derleme ciktilari
+*.iml

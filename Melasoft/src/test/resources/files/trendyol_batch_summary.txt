@@ -1,0 +1,10 @@
+Güncelleme Özeti - 2025-10-09T23:36:36.023593300Z
+Toplam satır: 1443
+Gönderilen öğe: 1443
+Uyarılar: 2
+Kritik Hatalar (errors list): 0
+Başarısız kalan benzersiz ürün sayısı (unresolvedBarcodes): 1
+
+Unresolved Barkod Örnekleri (ilk 200):
+
+

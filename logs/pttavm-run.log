@@ -1,0 +1,52 @@
+Eki 09, 2025 3:49:34 ÖS com.sites.step_def.PttAvmStockPriceUpdaterRun main
+SEVERE: Main exception
+java.io.FileNotFoundException: C:\Users\Yns\Downloads\PTTTEST.xlsx (Sistem belirtilen yolu bulamıyor)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:219)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:157)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:112)
+	at com.sites.step_def.PttAvmStockPriceUpdaterRun.readProductsFromExcel(PttAvmStockPriceUpdaterRun.java:85)
+	at com.sites.step_def.PttAvmStockPriceUpdaterRun.main(PttAvmStockPriceUpdaterRun.java:278)
+
+Eki 09, 2025 4:24:44 ÖS com.sites.step_def.PttAvmStockPriceUpdaterRun readProductsFromExcel
+INFO: Excel okundu, ürün sayısı: 3
+Eki 09, 2025 4:24:44 ÖS com.sites.step_def.PttAvmStockPriceUpdaterRun main
+SEVERE: Main exception
+java.lang.NullPointerException
+	at com.sites.step_def.PttAvmStockPriceUpdaterRun.buildWssSecurity(PttAvmStockPriceUpdaterRun.java:131)
+	at com.sites.step_def.PttAvmStockPriceUpdaterRun.buildSoap(PttAvmStockPriceUpdaterRun.java:150)
+	at com.sites.step_def.PttAvmStockPriceUpdaterRun.updateProducts(PttAvmStockPriceUpdaterRun.java:193)
+	at com.sites.step_def.PttAvmStockPriceUpdaterRun.main(PttAvmStockPriceUpdaterRun.java:281)
+
+Eki 09, 2025 4:25:41 ÖS com.sites.step_def.PttAvmStockPriceUpdaterRun readProductsFromExcel
+INFO: Excel okundu, ürün sayısı: 3
+Eki 09, 2025 4:25:41 ÖS com.sites.step_def.PttAvmStockPriceUpdaterRun updateProducts
+INFO: Batch 1 request yazıldı: logs\requests\request_20251009_132541_004_batch1.xml
+Eki 09, 2025 4:25:41 ÖS com.sites.step_def.PttAvmStockPriceUpdaterRun updateProducts
+INFO: Batch 1 response kaydedildi: logs\responses\response_20251009_132541_004_batch1_status500.xml (HTTP 500)
+Eki 09, 2025 4:25:41 ÖS com.sites.step_def.PttAvmStockPriceUpdaterRun parseResponse
+WARNING: HTTP non-2xx: 500
+Eki 09, 2025 4:36:07 ÖS com.sites.step_def.PttAvmStockPriceUpdaterRun readProductsFromExcel
+INFO: Excel okundu, ürün sayısı: 3
+Eki 09, 2025 4:36:07 ÖS com.sites.step_def.PttAvmStockPriceUpdaterRun updateProducts
+INFO: Batch 1 request yazıldı: logs\requests\request_20251009_133607_193_batch1.xml
+Eki 09, 2025 4:36:07 ÖS com.sites.step_def.PttAvmStockPriceUpdaterRun updateProducts
+INFO: Batch 1 response kaydedildi: logs\responses\response_20251009_133607_193_batch1_status500.xml (HTTP 500)
+Eki 09, 2025 4:36:07 ÖS com.sites.step_def.PttAvmStockPriceUpdaterRun parseResponse
+WARNING: HTTP non-2xx: 500
+Eki 09, 2025 4:47:45 ÖS com.sites.step_def.PttAvmStockPriceUpdaterRun readProductsFromExcel
+INFO: Excel okundu, ürün sayısı: 3
+Eki 09, 2025 4:47:45 ÖS com.sites.step_def.PttAvmStockPriceUpdaterRun updateProducts
+INFO: Batch 1 request yazıldı: logs\requests\request_20251009_134745_521_batch1.xml
+Eki 09, 2025 4:47:45 ÖS com.sites.step_def.PttAvmStockPriceUpdaterRun updateProducts
+INFO: Batch 1 response kaydedildi: logs\responses\response_20251009_134745_521_batch1_status500.xml (HTTP 500)
+Eki 09, 2025 4:47:45 ÖS com.sites.step_def.PttAvmStockPriceUpdaterRun parseResponse
+WARNING: HTTP non-2xx: 500
+Eki 09, 2025 4:48:01 ÖS com.sites.step_def.PttAvmStockPriceUpdaterRun readProductsFromExcel
+INFO: Excel okundu, ürün sayısı: 3
+Eki 09, 2025 4:48:01 ÖS com.sites.step_def.PttAvmStockPriceUpdaterRun updateProducts
+INFO: Batch 1 request yazıldı: logs\requests\request_20251009_134801_551_batch1.xml
+Eki 09, 2025 4:48:01 ÖS com.sites.step_def.PttAvmStockPriceUpdaterRun updateProducts
+INFO: Batch 1 response kaydedildi: logs\responses\response_20251009_134801_551_batch1_status500.xml (HTTP 500)
+Eki 09, 2025 4:48:01 ÖS com.sites.step_def.PttAvmStockPriceUpdaterRun parseResponse
+WARNING: HTTP non-2xx: 500

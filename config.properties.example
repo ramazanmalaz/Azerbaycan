@@ -1,0 +1,87 @@
+# ============================================================
+# ORNEK YAPILANDIRMA DOSYASI
+# Bu dosyayi "config.properties" olarak kopyalayip kendi
+# gercek bilgilerinizle doldurun. config.properties dosyasi
+# .gitignore ile haric tutulur ve ASLA commit edilmemelidir.
+# ============================================================
+
+browser=chrome
+
+# --- Oksid ---
+OksiteXML=https://www.oksid.com.tr/services/bayixmlgenel.php?key=YOUR_KEY&p=ideasoft&d=1
+OksiteXmlFull=https://www.oksid.com.tr/services/bayixmlgenel.php?key=YOUR_KEY&p=ideasoft&d=1
+Oksite=https://www.oksid.com.tr/bayi/giris.php
+UserOksite=YOUR_EMAIL
+PassOksite=YOUR_PASSWORD
+
+# --- Kadioglu ---
+Kadio=https://www.bilgisayarim.com.tr/login.aspx
+CariKadio=YOUR_CARI
+UserKadio=YOUR_USER
+PassKadio=YOUR_PASSWORD
+KadioXmlUrl=http://www.bilgisayarim.com.tr/xml?clientcode=XXXX&username=XXXX&password=XXXX
+
+# --- Denge ---
+Denge=https://www.edenge.com.tr/
+UserDenge=YOUR_EMAIL
+PassDenge=YOUR_PASSWORD
+
+# --- BayiKanali ---
+BayiKanali=https://www.bayikanali.com/Login.aspx?returnUrl=/index.aspx
+CariBayiKanali=YOUR_CARI
+UserBayiKanali=YOUR_USER
+PassBayiKanali=YOUR_PASSWORD
+
+# --- Gemini API anahtarlari (gerektigi kadar ekleyin) ---
+GeminiApiUnicorn2=YOUR_GEMINI_API_KEY
+GeminiUrl=https://gemini.google.com/
+
+apiTest=https://api.ipify.org?format=text
+
+# --- Teknosa ---
+Teknosa=https://teknosatr-prod.mirakl.net/marketplace-dashboard/
+UserTeknosa=YOUR_EMAIL
+PassTeknosa=YOUR_PASSWORD
+TeknosaApiKey=YOUR_API_KEY
+TeknosaMiraklBaseUrl=https://teknosatr-prod.mirakl.net
+TeknosaShopId=YOUR_SHOP_ID
+
+# --- Trendyol ---
+Trendyol=https://partner.trendyol.com/auth/login?redirect=%2F
+UserTrendyol=YOUR_EMAIL
+PassTrendyol=YOUR_PASSWORD
+TrendyolUrunEkle=https://partner.trendyol.com/add-from-catalog
+supplierId=YOUR_SUPPLIER_ID
+apiKey=YOUR_API_KEY
+apiSecret=YOUR_API_SECRET
+apiBase=https://apigw.trendyol.com
+previewMode=false
+verifyCount=10
+
+# --- PTT AVM ---
+PttSaticiId=YOUR_SATICI_ID
+PttToken=YOUR_TOKEN
+PttEndPoint=https://ws.pttavm.com:93/service.svc
+PttApiUser=YOUR_API_USER
+PttApiPass=YOUR_API_PASS
+
+# --- Index ---
+IndexKatalogIndex=https://www.indexgruppazar.com/api/xml/xml_request?cmpId=1&dealerCode=YOUR_CODE&op=k
+IndexBarkod=https://www.indexgruppazar.com/api/xml/xml_request?cmpId=1&dealerCode=YOUR_CODE&op=b
+IndexDetayKatalog=https://www.indexgruppazar.com/api/xml/xml_request?cmpId=1&dealerCode=YOUR_CODE&op=kd
+IndexStock=https://www.indexgruppazar.com/api/xml/xml_request?cmpId=1&dealerCode=YOUR_CODE&op=s
+IndexFiyat=https://www.indexgruppazar.com/api/xml/xml_request?cmpId=1&dealerCode=YOUR_CODE&op=f
+
+# --- HepsiBurada ---
+HBMagazaId=YOUR_MAGAZA_ID
+HBServisAnahtari=YOUR_SERVICE_KEY
+HBUserName=YOUR_EMAIL
+HBPassWord=YOUR_PASSWORD
+
+# --- N11 ---
+N11ApiKey=YOUR_API_KEY
+N11ApiPass=YOUR_API_PASS
+
+# --- AWS S3 ---
+AwsAccessKey=YOUR_AWS_ACCESS_KEY
+AwsSecretKey=YOUR_AWS_SECRET_KEY
